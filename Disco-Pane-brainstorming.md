@@ -7,7 +7,7 @@ With the static approach, when we want to change the list of add-ons or editoria
   2. Translated strings need to be extracted to appear in pontoon
   3. The strings need to be translated (and those translations are automatically committed to our repos)
 
-If a push happens after step 1 or 2, users will see untranslated content.
+If a push happens after step 1 or 2 before step 3 is done for all languages, users will see untranslated content.
 
 ## Dynamic approach
 
