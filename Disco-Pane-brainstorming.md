@@ -23,4 +23,4 @@ We would store the translations like we store the add-ons translations, expose t
 ***
 
 In any case, we *will* need some dynamic layer, we can't make everything static, since we need to
-check that the add-ons still exist, we need their latest public version etc.
+check that the add-ons still exist, we need their latest public version, we need to pull them out quickly in case of security problems, etc
